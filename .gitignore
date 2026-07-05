@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# build files
+build/
+threads/build/
+
+# object files
+*.o
+*.d
+*.bin
+*.dsk
