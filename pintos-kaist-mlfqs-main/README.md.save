@@ -1,0 +1,21 @@
+# PintOS MLFQS Scheduler Implementation
+
+## Overview
+This project implements the Multi-Level Feedback Queue Scheduler (MLFQS) in PintOS, an instructional operating system. The scheduler dynamically computes thread priorities based on runtime behavior, enabling adaptive and fair CPU scheduling without relying on manually assigned priorities.
+
+The implementation combines operating system concepts with mathematical modeling and low-level systems programming.
+
+---
+
+## Key Features
+- Adaptive CPU scheduling using Multi-Level Feedback Queue Scheduler (MLFQS)
+- Fixed-point arithmetic (Q17.14 format) for kernel-level computations
+- Exponentially Weighted Moving Average (EWMA) for system load tracking
+- Dynamic priority recalculation and preemptive scheduling
+- Efficient thread management with priority-based ready queue ordering
+
+---
+
+## Core Scheduling Model
+
+### Load Average
